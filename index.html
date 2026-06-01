@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Student Grade Calculator</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Subject</th>
+                <th>Marks</th>
+                <th>Grade</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Science</td>
+                <td><input type="number" id="science" min="0" max="100"></td>
+                <td id="scienceGrade">-</td>
+            </tr>
+
+            <tr>
+                <td>Math</td>
+                <td><input type="number" id="math" min="0" max="100"></td>
+                <td id="mathGrade">-</td>
+            </tr>
+
+            <tr>
+                <td>English</td>
+                <td><input type="number" id="english" min="0" max="100"></td>
+                <td id="englishGrade">-</td>
+            </tr>
+
+            <tr>
+                <td>Hindi</td>
+                <td><input type="number" id="hindi" min="0" max="100"></td>
+                <td id="hindiGrade">-</td>
+            </tr>
+
+            <tr>
+                <td>Social Science</td>
+                <td><input type="number" id="social" min="0" max="100"></td>
+                <td id="socialGrade">-</td>
+            </tr>
+
+            <tr>
+                <td>Sanskrit</td>
+                <td><input type="number" id="sanskrit" min="0" max="100"></td>
+                <td id="sanskritGrade">-</td>
+            </tr>
+
+            <tr>
+                <td colspan="2"><b>Overall Grade</b></td>
+                <td id="overallGrade" class="overall-grade">-</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <button onclick="calculateGrades()">Calculate Grades</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
